@@ -7,5 +7,6 @@ I am particularly passionate about three things: building intelligent models tha
 I strongly believe in the power of connection and community. I am always open to networking with peers, mentors, and industry leaders. Let's connect and share our passion for building the future of tech!
 
 💼 Connect with me on LinkedIn: www.linkedin.com/in/neerpatel2255
+
 🐙 Check out my code on GitHub: https://github.com/neerpatel2255
 
