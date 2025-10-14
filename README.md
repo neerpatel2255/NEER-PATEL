@@ -9,6 +9,3 @@ I strongly believe in the power of connection and community. I am always open to
 💼 Connect with me on LinkedIn: www.linkedin.com/in/neerpatel2255
 🐙 Check out my code on GitHub: https://github.com/neerpatel2255
 
-LinkedIn: www.linkedin.com/in/neerpatel2255
-
-GitHub: https://github.com/neerpatel2255
