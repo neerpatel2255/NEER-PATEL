@@ -1,12 +1,71 @@
-Hello there! I'm Patel Neer Sanjaybhai, a first-year Computer Science student diving deep into the exciting fields of Artificial Intelligence and Machine Learning 🧠. I am driven by a curiosity to see how data and algorithms can be harnessed to create smarter, more efficient solutions 💡.
+<div align="center">
 
-My current learning path is twofold: I am solidifying my fundamentals in programming with Python and C 🐍, while also actively developing my skills in full-stack web development with the MERN stack and SQL 🚀. This dual focus allows me to understand both the core logic of software and the architecture of modern web applications.
+# Hey, I'm Neer Patel.
 
-I am particularly passionate about three things: building intelligent models that can learn and predict 📈, contributing to the collaborative spirit of open-source software 🌐, and finding innovative ways to use technology to address real-world challenges ✨.
+**Developer · Curious Learner · Open Source Enthusiast**
 
-I strongly believe in the power of connection and community. I am always open to networking with peers, mentors, and industry leaders. Let's connect and share our passion for building the future of tech!
+Building things. Breaking things. Learning how they work.
 
-💼 Connect with me on LinkedIn: www.linkedin.com/in/neerpatel2255
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/neerpatel2255/)
 
-🐙 Check out my code on GitHub: https://github.com/neerpatel2255
+</div>
+
+---
+
+### A little about me
+
+I'm a second-year Computer Science (AI & ML) student at VIT
+Chennai, India.
+
+I enjoy building software that solves real problems, exploring
+how things work behind the scenes, and turning random ideas
+into working projects.
+
+Currently, I'm exploring full-stack development, contributing
+to open source, and getting better at software engineering
+one project at a time.
+
+### Things I'm building
+
+| Project | What it's about |
+| --- | --- |
+| EverBond | My independent web development studio. |
+| Stillpoint | An Android app designed to reduce endless short-video scrolling. |
+| ReUseHub | A campus event resource-sharing system. |
+| Timezone Clock | A minimal web application for exploring time across different time zones. |
+
+### My developer toolkit
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cpp,python,java,js,html,css,git,github,linux,vscode,vite&perline=6" />
+
+</div>
+
+### Currently exploring
+
+- Full-stack web development
+- Data structures and algorithms
+- Open-source collaboration
+- Android development
+- Artificial intelligence and machine learning
+
+### Beyond the code
+
+I like experimenting with new ideas, participating in
+hackathons, discovering interesting technologies, and
+building things simply because I'm curious about them.
+
+I'm always open to collaborating, learning from other
+developers, and working on interesting problems.
+
+---
+
+<div align="center">
+
+**Build something worth using.**
+
+Thanks for stopping by.
+
+</div>
 
